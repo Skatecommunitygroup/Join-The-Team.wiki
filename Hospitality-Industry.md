@@ -1,3 +1,5 @@
+**Kitchen Mamager**
+
 Burger 
 
 - To cook a California-style burger, form seasoned ground beef patties, cook them on a grill or skillet, add melted cheese, and pile high on a toasted bun with fresh toppings like sliced avocado, lettuce, and tomato.
@@ -34,3 +36,17 @@ Drinks
 
 - To order a shipment of water, soda, and juice, you can work with a specialized beverage delivery service, a general commercial water delivery company, or a national shipping carrier like FedEx or UPS, depending on the scale and destination of your order.
 
+
+**GA Cashier**
+
+A general administrative cashier is primarily responsible for accurately processing customer payments, including cash, credit, and debit, while maintaining a clean checkout area, balancing cash drawers, and providing basic customer service by answering questions and handling returns or exchanges; they may also perform additional administrative tasks like record-keeping, reconciling transactions, and reporting discrepancies.
+
+**Assistant Manager**
+
+An assistant manager's primary duties include supervising staff, ensuring smooth daily operations, managing inventory, handling customer concerns, assisting with hiring and training, monitoring employee performance, and supporting the store manager in achieving sales and profitability goals, often filling in for the manager when needed; essentially acting as a key support role in the overall management of a business unit.
+
+**V.I.P Cashgier**
+
+A VIP cashier's primary responsibility is to provide exceptional customer service to high-value clients, handling their transactions with utmost discretion and attentiveness, often including personalized services like expedited checkout, special requests, and maintaining a high level of confidentiality, while ensuring all standard cashier duties are performed accurately.
+
+``
